@@ -12,7 +12,6 @@ Self-host the full platform free forever. Released under [BSL 1.1](https://maria
 |-----------|-------------|---------|
 | **[mcpworks-api](https://github.com/MCPWorks-Technologies-Inc/mcpworks-api)** | Core platform — FastAPI backend, nsjail code sandbox, agent runtime, namespace hosting | BSL 1.1 |
 | **[linkedin-pages-mcp](https://github.com/MCPWorks-Technologies-Inc/linkedin-pages-mcp)** | MCP server for LinkedIn Company Page management via the official Community Management API | MIT |
-| **[mcpworks-runner](https://github.com/MCPWorks-Technologies-Inc/mcpworks-runner)** | LLM chat interface for MCPWorks MCP services | Apache 2.0 |
 
 ### Quick Start
 
@@ -30,7 +29,7 @@ Add to your AI assistant's `.mcp.json`:
   "mcpServers": {
     "myns-create": {
       "type": "http",
-      "url": "https://myns.create.mcpworks.io/mcp",
+      "url": "https://api.mcpworks.io/mcp/create/myns",
       "headers": { "Authorization": "Bearer YOUR_API_KEY" }
     }
   }
